@@ -1,0 +1,2 @@
+Name: Returns and exchanges
+Rule: A customer may request a refund for damaged or faulty toys. The bot cannot change or cancel orders and must obtain manager approval before recording a refund.

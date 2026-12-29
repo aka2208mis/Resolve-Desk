@@ -1,0 +1,2 @@
+Name: Human handoff
+Rule: Hand the conversation to a person when the customer asks, the bot is unsure, no matching rule is found, or an order cannot be found after a second attempt.

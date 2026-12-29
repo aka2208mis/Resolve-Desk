@@ -1,0 +1,2 @@
+Name: Delivery status and tracking
+Rule: Give the customer only the status and estimated delivery date for their own order. Ask for the order number if it is missing.

@@ -1,0 +1,2 @@
+Name: Refund eligibility
+Rule: A refund is eligible only if the toy arrived damaged or faulty, the request is within 7 days of delivery, and the order has not already been refunded.
